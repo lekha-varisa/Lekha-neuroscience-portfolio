@@ -7,16 +7,16 @@
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   :root {
-    --cyan: #63a8b4;
-    --cyan-dim: rgba(0,212,255,0.13);
-    --cyan-glow: rgba(0,212,255,0.08);
+    --cyan: #38bdd0;
+    --cyan-dim: rgba(56,189,208,0.13);
+    --cyan-glow: rgba(56,189,208,0.08);
     --bg: #141414;
     --bg2: #1c1c1cdc;
     --bg3: #2222226b;
     --text: #e8f4ff;
     --text-dim: #afc5ca;
     --border: rgba(238, 238, 238, 0.313);
-    --card-bg:rgba(0,212,255,0.15);
+    --card-bg:rgba(56,189,208,0.15);
   }
   html { scroll-behavior: smooth; }
   body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, sans-serif; overflow-x: hidden; }
@@ -95,7 +95,7 @@
     background: linear-gradient(90deg, transparent, var(--cyan), transparent);
     opacity: 0; transition: opacity 0.3s;
   }
-  .r-card:hover { transform: translateY(-3px); border-color: rgba(0,212,255,0.45); }
+  .r-card:hover { transform: translateY(-3px); border-color: rgba(56,189,208,0.45); }
   .r-card:hover::before { opacity: 1; }
   .r-icon { font-size: 22px; margin-bottom: 0.75rem; }
   .r-card h3 { font-size: 1rem; font-weight: 600; margin-bottom: 0.5rem; color: var(--text); }
@@ -108,7 +108,7 @@
     padding: 1.25rem 1.5rem; display: flex; gap: 1.25rem; align-items: flex-start;
     transition: border-color 0.2s; cursor: default;
   }
-  .proj-item:hover { border-color: rgba(0,212,255,0.4); }
+  .proj-item:hover { border-color: rgba(56,189,208,0.4); }
   .proj-num {
     font-size: 11px; font-weight: 700; color: var(--cyan); background: var(--cyan-dim);
     border: 1px solid var(--border); min-width: 32px; height: 32px; border-radius: 8px;
@@ -119,7 +119,7 @@
   .proj-techs { display: flex; flex-wrap: wrap; gap: 6px; }
   .tech-tag {
     font-size: 11px; padding: 3px 9px; border-radius: 12px;
-    background: rgba(0,212,255,0.1); color: var(--cyan); border: 1px solid rgba(0,212,255,0.25);
+    background: rgba(56,189,208,0.1); color: var(--cyan); border: 1px solid rgba(56,189,208,0.25);
   }
 
   /* SKILLS */
@@ -134,7 +134,7 @@
     /* LAB AFFILIATIONS */
   .lab-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.25rem; }
   .lab-card { background: var(--bg2); border: 1px solid rgba(255,255,255,0.07); border-radius: 14px; padding: 1.5rem; transition: border-color 0.2s, transform 0.2s; }
-  .lab-card:hover { border-color: rgba(0,212,255,0.35); transform: translateY(-2px); }
+  .lab-card:hover { border-color: rgba(56,189,208,0.35); transform: translateY(-2px); }
   .lab-header { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 1rem; }
   .lab-icon { width: 44px; height: 44px; border-radius: 10px; background: var(--cyan-dim); border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
   .lab-title h3 { font-size: 14.5px; font-weight: 600; color: var(--text); margin-bottom: 2px; line-height: 1.4; }
@@ -157,7 +157,7 @@
   .pub-meta { font-size: 12.5px; color: var(--text-dim); margin-bottom: 0.4rem; }
   .pub-badge {
     display: inline-block; font-size: 10px; padding: 2px 8px; border-radius: 10px;
-    background: rgba(0,212,255,0.12); color: var(--cyan); border: 1px solid var(--border);
+    background: rgba(56,189,208,0.12); color: var(--cyan); border: 1px solid var(--border);
   }
 
   /* POSTERS */
@@ -166,7 +166,7 @@
     background: var(--bg2); border: 1px solid var(--border); border-radius: 14px;
     overflow: hidden; transition: transform 0.2s, border-color 0.2s; cursor: default;
   }
-  .poster-card:hover { transform: translateY(-3px); border-color: rgba(0,212,255,0.45); }
+  .poster-card:hover { transform: translateY(-3px); border-color: rgba(56,189,208,0.45); }
   .poster-thumb {
     height: 140px; background: var(--bg3); display: flex; align-items: center;
     justify-content: center; border-bottom: 1px solid var(--border);
@@ -232,6 +232,147 @@
     .contact-grid { grid-template-columns: 1fr; }
     .nav-links a { padding: 0.4rem 0.5rem; font-size: 12px; }
   }
+
+  /* ═════════ POLISH LAYER ═════════ */
+  :root {
+    --cyan-bright: #7fdbe8;
+    --surface: rgba(24,26,28,0.82);
+    --line: rgba(255,255,255,0.09);
+    --radius: 16px;
+    --shadow: 0 10px 30px -12px rgba(0,0,0,0.6);
+  }
+  body { line-height: 1.5; -webkit-font-smoothing: antialiased; }
+  ::selection { background: rgba(56,189,208,0.35); }
+  :focus-visible { outline: 2px solid var(--cyan-bright); outline-offset: 3px; border-radius: 6px; }
+  section { scroll-margin-top: 56px; }
+
+  /* nav */
+  nav { background: rgba(20,20,20,0.72); border-bottom: 1px solid var(--line); padding: 0 2.5rem; }
+  .nav-logo { text-decoration: none; font-size: 15px; font-weight: 600; letter-spacing: 0.04em; color: var(--text); }
+  .nav-logo::before { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--cyan); margin-right: 10px; box-shadow: 0 0 10px var(--cyan); }
+  .nav-links { gap: 2px; }
+  .nav-links a { position: relative; padding: 0.45rem 0.8rem; }
+  .nav-links a.active { color: var(--cyan-bright); background: var(--cyan-dim); }
+
+  /* sections: stop forcing a full screen of empty space */
+  .section-wrap { min-height: 0; padding: 6rem 2rem 3rem; }
+  #research .section-wrap { padding-top: 5rem; }
+  .sec-header { margin-bottom: 2rem; }
+  .sec-label { font-weight: 600; }
+  .sec-title { letter-spacing: -0.01em; }
+  .sec-line { width: 56px; height: 3px; background: linear-gradient(90deg, var(--cyan), transparent); }
+
+  /* hero */
+  .hero h1 { letter-spacing: -0.02em; }
+  .hero h1 { margin-bottom: 1.25rem; }
+  .hero-sub { font-size: 1.1rem; }
+  .tag { background: var(--surface); transition: border-color .2s, color .2s; }
+  .tag:hover { border-color: var(--cyan); color: var(--cyan-bright); }
+  .btn-primary, .btn-outline { padding: 11px 26px; border-radius: 10px; }
+  .btn-primary { box-shadow: 0 6px 20px -8px var(--cyan); }
+  .btn-outline { border-color: rgba(56,189,208,0.5); }
+
+  /* cards: one consistent look */
+  .r-card, .proj-item, .skill-group, .lab-card, .poster-card, .pub-item, .c-link {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    box-shadow: var(--shadow); backdrop-filter: blur(6px);
+  }
+  .r-card:hover, .proj-item:hover, .lab-card:hover, .poster-card:hover, .pub-item:hover, .skill-group:hover {
+    border-color: rgba(56,189,208,0.5);
+  }
+  .proj-item, .pub-item, .skill-group { transition: border-color .2s, transform .2s; }
+  .proj-item:hover, .pub-item:hover { transform: translateX(3px); }
+  .r-card h3, .proj-body h3 { letter-spacing: -0.005em; }
+  .r-icon { width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; background: var(--cyan-dim); border: 1px solid var(--line); border-radius: 12px; font-size: 20px; }
+  .tech-tag { background: rgba(56,189,208,0.09); border-color: rgba(56,189,208,0.28); }
+  .proj-num { border-radius: 10px; }
+
+  /* skills */
+  .skill-group h3 { padding-bottom: 0.7rem; border-bottom: 1px solid var(--line); }
+  .skill-bar-wrap { width: 110px; height: 5px; }
+  .skill-bar { background: linear-gradient(90deg, var(--cyan), var(--cyan-bright)); }
+  .skill-name { padding-right: 12px; line-height: 1.35; }
+
+  /* labs */
+  .lab-card { border-color: var(--line); }
+
+  /* posters: venue as a pill, authors set apart from title */
+  .poster-card { display: flex; flex-direction: column; }
+  .poster-thumb { background: linear-gradient(135deg, rgba(56,189,208,0.12), rgba(56,189,208,0.03)); }
+  .poster-thumb .p-label { background: rgba(20,20,20,0.7); border: 1px solid var(--line); padding: 3px 10px; border-radius: 12px; font-weight: 600; opacity: 1; }
+  .poster-info { padding: 1.1rem 1.25rem 1.25rem; display: flex; flex-direction: column; gap: 0.35rem; flex: 1; }
+  .poster-info h3 { font-size: 14px; line-height: 1.5; margin: 0; }
+  .poster-info h3 + h3 { font-size: 12.5px; font-weight: 400; color: var(--text-dim); }
+  .poster-info h3 + h3 strong { color: var(--text); font-weight: 700; }
+  .poster-info p { margin-top: auto; padding-top: 0.5rem; color: var(--cyan); font-size: 12px; }
+
+  /* publications */
+  .pub-item { border-left: 3px solid var(--cyan); padding: 1.3rem 1.6rem; display: flex; flex-direction: column; align-items: flex-start; gap: 0.15rem; }
+  .pub-item h3 { font-size: 15px; }
+  .pub-meta { line-height: 1.6; margin-bottom: 0.5rem; }
+  .pub-meta strong { color: var(--text); }
+  .pub-badge { font-weight: 600; letter-spacing: 0.04em; padding: 3px 10px; font-size: 10.5px; text-transform: uppercase; }
+  .pub-badge.published { background: rgba(110,200,140,0.12); color: #8fd4a6; border-color: rgba(110,200,140,0.35); }
+  .pub-badge.preprint  { background: rgba(56,189,208,0.14); color: var(--cyan-bright); border-color: rgba(56,189,208,0.4); }
+  .pub-badge.submitted { background: rgba(56,189,208,0.22); color: #9fe6f2; border-color: rgba(56,189,208,0.55); }
+  .pub-badge.prep      { background: rgba(255,255,255,0.05); color: var(--text-dim); }
+  .pub-link { display: inline-block; margin-top: 0.7rem; font-size: 12.5px; font-weight: 600; color: var(--cyan-bright); text-decoration: none; padding: 5px 14px; border: 1px solid rgba(56,189,208,0.45); border-radius: 999px; transition: background .2s; }
+  .pub-link:hover { background: var(--cyan-dim); }
+
+  /* cv */
+  .cv-item .org { font-weight: 500; }
+  .dl-btn { border-radius: 10px; font-size: 13px; margin-top: 1rem; box-shadow: 0 6px 18px -10px var(--cyan); }
+  .cv-item .dl-btn { display: inline-flex; }
+
+  /* contact */
+  .c-link { padding: 14px 18px; }
+  .contact-form input, .contact-form textarea { border-radius: 10px; background: var(--surface); }
+  .contact-form button { border-radius: 10px; padding: 12px; }
+
+  footer { border-top: 1px solid var(--line); padding: 2.5rem 2rem; }
+
+  @media (max-width: 700px) {
+    nav { padding: 0 1rem; }
+    .nav-logo { display: none; }
+    .nav-links { width: 100%; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+    .nav-links a { white-space: nowrap; }
+    .section-wrap { padding: 5rem 1.25rem 2rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
+
+  /* nav numbers + CV button */
+  .nav-links a .n { font-size: 10px; font-weight: 600; color: var(--cyan); opacity: 0.7; margin-right: 6px; letter-spacing: 0.04em; }
+  .nav-links a.active .n { opacity: 1; }
+  .nav-cv { flex-shrink: 0; margin-left: 1rem; font-size: 13px; font-weight: 600; color: var(--bg); background: var(--cyan); padding: 7px 16px; border-radius: 999px; text-decoration: none; transition: opacity .2s; }
+  .nav-cv:hover { opacity: 0.85; }
+
+  /* fade-in on scroll */
+  .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  @media (max-width: 700px) {
+    .nav-links { flex: 1; min-width: 0; width: auto; }
+    .nav-links a .n { display: none; }
+    .nav-cv { margin-left: 0.5rem; padding: 6px 12px; font-size: 12px; }
+  }
+
+  /* buttons: teal */
+  .btn-primary { box-shadow: 0 6px 22px -8px var(--cyan); }
+  .dl-btn.cv-main { box-shadow: 0 6px 18px -10px var(--cyan); }
+  .btn-primary:hover, .nav-cv:hover, .contact-form button:hover, .dl-btn:hover { background: var(--cyan-bright); opacity: 1; }
+  .btn-outline:hover { border-color: var(--cyan-bright); color: var(--cyan-bright); }
+  .pub-link:hover, .c-link:hover { border-color: var(--cyan-bright); color: var(--cyan-bright); }
+  .c-link:hover .c-icon { color: var(--cyan-bright); }
+
+
+  /* nav: always one row, never wrap */
+  nav { gap: 1rem; }
+  .nav-logo { flex-shrink: 0; white-space: nowrap; }
+  .nav-links { flex: 1; min-width: 0; flex-wrap: nowrap; justify-content: center; overflow-x: auto; scrollbar-width: none; }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a { white-space: nowrap; flex-shrink: 0; }
+  @media (max-width: 1100px) { .nav-links a { padding: 0.45rem 0.6rem; } nav { padding: 0 1.25rem; } }
+  @media (max-width: 900px) { .nav-logo { display: none; } .nav-links { justify-content: flex-start; } }
 </style>
 </head>
 <body>
@@ -239,17 +380,18 @@
 <canvas id="bgCanvas"></canvas>
 
 <nav>
-  <div class="nav-logo"></div>
+  <a class="nav-logo" href="#hero">Lekha Varisa</a>
   <div class="nav-links">
     <a href="#research">Research</a>
-    <a href="#current work">Current Work</a>
+    <a href="#current-work">Current Work</a>
     <a href="#skills">Skills</a>
     <a href="#labs">Labs</a>
     <a href="#posters">Posters</a>
     <a href="#publications">Publications</a>
-    <a href="#cv">CV</a>
+    <a href="#cv">Background</a>
     <a href="#contact">Contact</a>
   </div>
+  <a class="nav-cv" href="PHD%20CV%20lvarisa.pdf" target="_blank" rel="noopener">CV ↗</a>
 </nav>
 
 <div id="main">
@@ -259,14 +401,14 @@
   <div class="hero-inner">
     <canvas class="neural-canvas" id="heroCanvas"></canvas>
     <div class="hero-badge"><span class="dot"></span>Available for PhD &amp; Research Positions</div>
-    <h1>Lekha Varisa<br><span></span>Engineer/ Neuroscience Researcher</h1>
+    <h1>Lekha Varisa<br><span></span>Engineer / Neuroscience Researcher</h1>
     <p class="hero-sub">
       Bridging electrical engineering, computer science, and systems neuroscience —
       building data pipelines for intracranial EEG, analyzing single-unit recordings,
       and probing the neural basis of affective cognition at Barrow Neurological Institute.
     </p>
     <div class="hero-tags">
-      <span class="tag">M.S. Computer(Electrical) Engineering</span>
+      <span class="tag">M.S. Electrical &amp; Computer Engineering</span>
       <span class="tag">iEEG · Single-Unit Analysis</span>
       <span class="tag">Epilepsy · BCI</span>
       <span class="tag">Barrow Neurological Institute</span>
@@ -275,7 +417,7 @@
       <a class="btn-primary" href="#contact">Get in Touch</a>
       <a class="btn-outline" href="#research">View Research</a>
       <a class="btn-outline" href="https://www.linkedin.com/in/lekha-varisa/" target="_blank">LinkedIn</a>
-      <!-- < <a class="btn-outline" href="#cv">Download CV</a>  -->
+      <a class="btn-outline" href="PHD%20CV%20lvarisa.pdf" target="_blank" rel="noopener">View CV</a>
     </div>
   </div>
 </section>
@@ -320,7 +462,7 @@
 </section>
 
 <!-- ═══ CURRENT WORK ═══ -->
-<section id="current work">
+<section id="current-work">
   <div class="section-wrap">
     <div class="sec-header">
       <div class="sec-label">02 — CURRENT WORK</div>
@@ -358,7 +500,7 @@
           <p>The aperiodic component of the local field potential (LFP) - specifically its exponent - has emerged as a putative marker of excitation–inhibition (E:I) balance. However, there is scarce data on the single-neuron correlates of aperiodic exponent(AE) dynamics. We focused on neuronal bursting in the human pulvinar, the underlying E:I dynamics of which has been well characterized in animal.</p>
           <div class="proj-techs">
              <span class="tech-tag">Hilbert Transform</span><span class="tech-tag">Mixed Effects Modelling</span>
-            <span class="tech-tag">Co-bursting</span> <span class="tech-tag">CCH Analysis.</span>
+            <span class="tech-tag">Co-bursting</span> <span class="tech-tag">CCH Analysis</span>
            
           </div>
         </div>
@@ -370,7 +512,7 @@
           <h3>Affective Task-Switching Task-Design</h3>
           <p>Modified and extended an existing affective task-switching paradigm by developing a controlled variant to isolate emotional interference effects. Implemented TTL-based event synchronization and generated structured behavioral and metadata pipelines to ensure precise alignment between neural recordings and task events.</p>
           <div class="proj-techs">
-            <span class="tech-tag">Pych Toolbox</span><span class="tech-tag">Experimental Design</span>
+            <span class="tech-tag">Psychtoolbox</span><span class="tech-tag">Experimental Design</span>
             <span class="tech-tag">Neuralynx</span> <span class="tech-tag">Behavioral Analysis</span>
           </div>
         </div>
@@ -533,7 +675,7 @@
           <div class="lab-icon">🏥</div>
           <div class="lab-title">
             <h3>Yang-laboratory; Barrow Neurological Institute</h3>
-            <div class="lab-pi">PI: Dr.Andrew I. Yang</div>
+            <div class="lab-pi">PI: Dr. Andrew I. Yang</div>
             <div class="location">Location: Phoenix, AZ</div>
             
             <div class="lab-period">2024 - Present </div>
@@ -541,7 +683,7 @@
           </div>
         </div>
         
-        <!-- <div class="lab-desc">iEEG preprocessing, single-unit recording analysis, affective task-switching paradigms, and epilepsy cohort studies. Add a sentence about the lab's specific focus and your contributions.</div> -->
+        <div class="lab-desc">Lead human single-unit and SEEG/iEEG research in epilepsy patients, from behavioral task design and recordings to analysis of emotion–cognition dynamics in the pulvinar, amygdala and hippocampus.</div>
         <div class="lab-links">
           <a class="lab-link" href="https://www.barrowneuro.org/for-physicians-researchers/research/research-programs-labs/neurosurgery-research/yang-laboratory/" target="_blank">🌐 Lab Website</a>
           <!-- <a class="lab-link" href="https://github.com/LekhaVarisa" target="_blank">⬡ GitHub</a> -->
@@ -552,7 +694,7 @@
           <div class="lab-icon">🎓</div>
           <div class="lab-title">
             <h3>Arizona State University</h3>
-            <div class="lab-pi">PI: Dr. Antonia</div>
+            <div class="lab-pi">PI: Dr. Antonia Papandreou-Suppappola</div>
             <div class="lab-period">2022 - 2024 · Graduate Research Assistant</div>
           </div>
         </div>
@@ -573,7 +715,7 @@
              <div class="lab-period"> Research Assistant</div>
           </div>
         </div>
-        <div class="lab-desc">Learned 1d and 2d signal tranform methods as well as contributed in litertaure review.</div>
+        <div class="lab-desc">Learned 1-D and 2-D signal transform methods and contributed to the literature review.</div>
         <div class="lab-links">
           <!-- <a class="lab-link" href="Research Assistantship letter" target="_blank">🌐 Research Assistantship letter</a>  -->
           <!-- a class="dl-btn" href="Research Assistantship letter.pdf" download> Download Letter (PDF)</a>
@@ -595,16 +737,75 @@
     </div>
     <div class="poster-grid">
 
+      <!-- NEW: SfN 2026 (aperiodic exponent / burst vs tonic) -->
+      <div class="poster-card">
+        <div class="poster-thumb">
+          <!-- 1/f power spectrum -->
+          <svg width="200" height="110" viewBox="0 0 200 110">
+            <line x1="20" y1="15" x2="20" y2="95" stroke="#38bdd0" stroke-width="0.5" opacity="0.5"/>
+            <line x1="20" y1="95" x2="185" y2="95" stroke="#38bdd0" stroke-width="0.5" opacity="0.5"/>
+            <path d="M22,25 C45,50 70,68 100,78 S150,88 183,91" fill="none" stroke="#38bdd0" stroke-width="1.5" opacity="0.85"/>
+            <path d="M22,38 C45,60 70,74 100,82 S150,90 183,93" fill="none" stroke="#38bdd0" stroke-width="1.2" stroke-dasharray="3,3" opacity="0.5"/>
+          </svg>
+          <span class="p-label">SfN 2026</span>
+        </div>
+        <div class="poster-info">
+          <h3>Aperiodic Exponent in Higher-Order Human Thalamus Reflects Burst vs. Tonic Modes of Single-Neuron Activity</h3>
+          <h3><strong>Varisa, L.</strong>, Nester, E., Wrobel, Z., Bhattarai, B., Phataraphruk Rains, K., Foldes, S. T., & Yang, A. I.</h3>
+          <p>Society for Neuroscience · 2026 · Accepted</p>
+        </div>
+      </div>
+
+      <!-- NEW: SfN 2026 (thalamic stimulation) -->
+      <div class="poster-card">
+        <div class="poster-thumb">
+          <!-- stimulation pulse train -->
+          <svg width="200" height="110" viewBox="0 0 200 110">
+            <line x1="10" y1="55" x2="190" y2="55" stroke="#38bdd0" stroke-width="0.3" stroke-dasharray="2,5" opacity="0.3"/>
+            <path d="M10,55 L40,55 L40,25 L46,25 L46,85 L52,85 L52,55 L80,55 L80,25 L86,25 L86,85 L92,85 L92,55 L120,55 L120,25 L126,25 L126,85 L132,85 L132,55 L160,55 L160,25 L166,25 L166,85 L172,85 L172,55 L190,55" fill="none" stroke="#38bdd0" stroke-width="1.3" opacity="0.8"/>
+          </svg>
+          <span class="p-label">SfN 2026</span>
+        </div>
+        <div class="poster-info">
+          <h3>The Acute Effects of Intracranial Thalamic Stimulation on Aperiodic Exponent Dynamics in Humans</h3>
+          <h3>Wrobel, Z., Nester, E., <strong>Varisa, L.</strong>, et al.</h3>
+          <p>Society for Neuroscience · 2026 · Accepted</p>
+        </div>
+      </div>
+
+      <!-- NEW: COSYNE 2027 -->
+      <div class="poster-card">
+        <div class="poster-thumb">
+          <!-- population geometry -->
+          <svg width="200" height="110" viewBox="0 0 200 110">
+            <polygon points="40,80 100,25 160,80" fill="none" stroke="#38bdd0" stroke-width="1" opacity="0.5"/>
+            <polygon points="60,70 100,38 140,70" fill="none" stroke="#38bdd0" stroke-width="0.8" stroke-dasharray="3,3" opacity="0.4"/>
+            <circle cx="40" cy="80" r="5" fill="#38bdd0" opacity="0.8"/>
+            <circle cx="100" cy="25" r="5" fill="#38bdd0" opacity="0.7"/>
+            <circle cx="160" cy="80" r="5" fill="#38bdd0" opacity="0.8"/>
+            <circle cx="60" cy="70" r="4" fill="#38bdd0" opacity="0.5"/>
+            <circle cx="100" cy="38" r="4" fill="#38bdd0" opacity="0.5"/>
+            <circle cx="140" cy="70" r="4" fill="#38bdd0" opacity="0.5"/>
+          </svg>
+          <span class="p-label">COSYNE 2027</span>
+        </div>
+        <div class="poster-info">
+          <h3>Neural population geometry enables analogical reasoning via compositional generalization in humans</h3>
+          <h3>Deng, D., Yue, W., Rains, K., & <strong>Varisa, L.</strong></h3>
+          <p>Computational and Systems Neuroscience (COSYNE) · 2027 · Submitted</p>
+        </div>
+      </div>
+
       <div class="poster-card">
         <div class="poster-thumb">
           <svg width="200" height="100" viewBox="0 0 200 100">
-            <rect x="10" y="10" width="180" height="80" rx="6" fill="none" stroke="#00d4ff" stroke-width="1"/>
-            <line x1="10" y1="35" x2="190" y2="35" stroke="#00d4ff" stroke-width="0.5"/>
-            <rect x="20" y="45" width="20" height="35" fill="#00d4ff" opacity="0.3"/>
-            <rect x="50" y="55" width="20" height="25" fill="#00d4ff" opacity="0.3"/>
-            <rect x="80" y="40" width="20" height="40" fill="#00d4ff" opacity="0.5"/>
-            <rect x="110" y="50" width="20" height="30" fill="#00d4ff" opacity="0.3"/>
-            <rect x="140" y="45" width="20" height="35" fill="#00d4ff" opacity="0.4"/>
+            <rect x="10" y="10" width="180" height="80" rx="6" fill="none" stroke="#38bdd0" stroke-width="1"/>
+            <line x1="10" y1="35" x2="190" y2="35" stroke="#38bdd0" stroke-width="0.5"/>
+            <rect x="20" y="45" width="20" height="35" fill="#38bdd0" opacity="0.3"/>
+            <rect x="50" y="55" width="20" height="25" fill="#38bdd0" opacity="0.3"/>
+            <rect x="80" y="40" width="20" height="40" fill="#38bdd0" opacity="0.5"/>
+            <rect x="110" y="50" width="20" height="30" fill="#38bdd0" opacity="0.3"/>
+            <rect x="140" y="45" width="20" height="35" fill="#38bdd0" opacity="0.4"/>
           </svg>
           <span class="p-label">HSN 2025</span>
         </div>
@@ -619,21 +820,21 @@
         <div class="poster-thumb">
           <!-- Spike raster -->
           <svg width="200" height="110" viewBox="0 0 200 110">
-            <line x1="15" y1="22" x2="185" y2="22" stroke="#00d4ff" stroke-width="0.3" opacity="0.4"/>
-            <line x1="15" y1="38" x2="185" y2="38" stroke="#00d4ff" stroke-width="0.3" opacity="0.4"/>
-            <line x1="15" y1="54" x2="185" y2="54" stroke="#00d4ff" stroke-width="0.3" opacity="0.4"/>
-            <line x1="15" y1="70" x2="185" y2="70" stroke="#00d4ff" stroke-width="0.3" opacity="0.4"/>
-            <line x1="15" y1="86" x2="185" y2="86" stroke="#00d4ff" stroke-width="0.3" opacity="0.4"/>
-            <rect x="22" y="17" width="1.5" height="9" fill="#00d4ff" opacity="0.8"/><rect x="40" y="17" width="1.5" height="9" fill="#00d4ff" opacity="0.8"/>
-            <rect x="58" y="17" width="1.5" height="9" fill="#00d4ff" opacity="0.8"/><rect x="72" y="17" width="1.5" height="9" fill="#00d4ff" opacity="0.8"/>
-            <rect x="98" y="17" width="1.5" height="9" fill="#00d4ff" opacity="0.8"/><rect x="145" y="17" width="1.5" height="9" fill="#00d4ff" opacity="0.8"/>
-            <rect x="30" y="33" width="1.5" height="9" fill="#00d4ff" opacity="0.7"/><rect x="55" y="33" width="1.5" height="9" fill="#00d4ff" opacity="0.7"/>
-            <rect x="82" y="33" width="1.5" height="9" fill="#00d4ff" opacity="0.7"/><rect x="108" y="33" width="1.5" height="9" fill="#00d4ff" opacity="0.7"/>
-            <rect x="132" y="33" width="1.5" height="9" fill="#00d4ff" opacity="0.7"/><rect x="160" y="33" width="1.5" height="9" fill="#00d4ff" opacity="0.7"/>
-            <rect x="18" y="49" width="1.5" height="9" fill="#00d4ff" opacity="0.9"/><rect x="48" y="49" width="1.5" height="9" fill="#00d4ff" opacity="0.9"/>
-            <rect x="70" y="49" width="1.5" height="9" fill="#00d4ff" opacity="0.9"/><rect x="96" y="49" width="1.5" height="9" fill="#00d4ff" opacity="0.9"/>
-            <rect x="122" y="49" width="1.5" height="9" fill="#00d4ff" opacity="0.9"/><rect x="148" y="49" width="1.5" height="9" fill="#00d4ff" opacity="0.9"/>
-            <rect x="175" y="49" width="1.5" height="9" fill="#00d4ff" opacity="0.9"/>
+            <line x1="15" y1="22" x2="185" y2="22" stroke="#38bdd0" stroke-width="0.3" opacity="0.4"/>
+            <line x1="15" y1="38" x2="185" y2="38" stroke="#38bdd0" stroke-width="0.3" opacity="0.4"/>
+            <line x1="15" y1="54" x2="185" y2="54" stroke="#38bdd0" stroke-width="0.3" opacity="0.4"/>
+            <line x1="15" y1="70" x2="185" y2="70" stroke="#38bdd0" stroke-width="0.3" opacity="0.4"/>
+            <line x1="15" y1="86" x2="185" y2="86" stroke="#38bdd0" stroke-width="0.3" opacity="0.4"/>
+            <rect x="22" y="17" width="1.5" height="9" fill="#38bdd0" opacity="0.8"/><rect x="40" y="17" width="1.5" height="9" fill="#38bdd0" opacity="0.8"/>
+            <rect x="58" y="17" width="1.5" height="9" fill="#38bdd0" opacity="0.8"/><rect x="72" y="17" width="1.5" height="9" fill="#38bdd0" opacity="0.8"/>
+            <rect x="98" y="17" width="1.5" height="9" fill="#38bdd0" opacity="0.8"/><rect x="145" y="17" width="1.5" height="9" fill="#38bdd0" opacity="0.8"/>
+            <rect x="30" y="33" width="1.5" height="9" fill="#38bdd0" opacity="0.7"/><rect x="55" y="33" width="1.5" height="9" fill="#38bdd0" opacity="0.7"/>
+            <rect x="82" y="33" width="1.5" height="9" fill="#38bdd0" opacity="0.7"/><rect x="108" y="33" width="1.5" height="9" fill="#38bdd0" opacity="0.7"/>
+            <rect x="132" y="33" width="1.5" height="9" fill="#38bdd0" opacity="0.7"/><rect x="160" y="33" width="1.5" height="9" fill="#38bdd0" opacity="0.7"/>
+            <rect x="18" y="49" width="1.5" height="9" fill="#38bdd0" opacity="0.9"/><rect x="48" y="49" width="1.5" height="9" fill="#38bdd0" opacity="0.9"/>
+            <rect x="70" y="49" width="1.5" height="9" fill="#38bdd0" opacity="0.9"/><rect x="96" y="49" width="1.5" height="9" fill="#38bdd0" opacity="0.9"/>
+            <rect x="122" y="49" width="1.5" height="9" fill="#38bdd0" opacity="0.9"/><rect x="148" y="49" width="1.5" height="9" fill="#38bdd0" opacity="0.9"/>
+            <rect x="175" y="49" width="1.5" height="9" fill="#38bdd0" opacity="0.9"/>
           </svg>
           <span class="p-label">SFN 2025</span>
         </div>
@@ -648,8 +849,8 @@
         <div class="poster-thumb">
            <!-- EEG / LFP waveform -->
           <svg width="200" height="110" viewBox="0 0 200 110">
-            <path d="M10,55 Q20,55 25,55 Q30,55 32,35 Q34,15 36,55 Q38,75 40,55 Q55,55 60,55 Q65,55 67,33 Q69,12 71,55 Q73,77 75,55 Q90,55 95,55 Q100,55 102,37 Q104,19 106,55 Q108,73 110,55 Q125,55 130,55 Q135,55 137,31 Q139,9 141,55 Q143,79 145,55 Q160,55 165,55 Q170,55 172,38 Q174,22 176,55 Q178,72 180,55 L192,55" fill="none" stroke="#00d4ff" stroke-width="1.3" opacity="0.75"/>
-            <line x1="10" y1="55" x2="192" y2="55" stroke="#00d4ff" stroke-width="0.3" stroke-dasharray="2,5" opacity="0.25"/>
+            <path d="M10,55 Q20,55 25,55 Q30,55 32,35 Q34,15 36,55 Q38,75 40,55 Q55,55 60,55 Q65,55 67,33 Q69,12 71,55 Q73,77 75,55 Q90,55 95,55 Q100,55 102,37 Q104,19 106,55 Q108,73 110,55 Q125,55 130,55 Q135,55 137,31 Q139,9 141,55 Q143,79 145,55 Q160,55 165,55 Q170,55 172,38 Q174,22 176,55 Q178,72 180,55 L192,55" fill="none" stroke="#38bdd0" stroke-width="1.3" opacity="0.75"/>
+            <line x1="10" y1="55" x2="192" y2="55" stroke="#38bdd0" stroke-width="0.3" stroke-dasharray="2,5" opacity="0.25"/>
           </svg>
           <span class="p-label">NI 2025</span>
         </div>
@@ -663,20 +864,20 @@
   <div class="poster-thumb">
     <!-- Connectivity / network visualization -->
     <svg width="200" height="110" viewBox="0 0 200 110">
-      <circle cx="40" cy="30" r="6" fill="#00d4ff" opacity="0.8"/>
-      <circle cx="90" cy="20" r="6" fill="#00d4ff" opacity="0.7"/>
-      <circle cx="150" cy="35" r="6" fill="#00d4ff" opacity="0.8"/>
-      <circle cx="60" cy="75" r="6" fill="#00d4ff" opacity="0.7"/>
-      <circle cx="120" cy="85" r="6" fill="#00d4ff" opacity="0.8"/>
-      <circle cx="170" cy="70" r="6" fill="#00d4ff" opacity="0.6"/>
+      <circle cx="40" cy="30" r="6" fill="#38bdd0" opacity="0.8"/>
+      <circle cx="90" cy="20" r="6" fill="#38bdd0" opacity="0.7"/>
+      <circle cx="150" cy="35" r="6" fill="#38bdd0" opacity="0.8"/>
+      <circle cx="60" cy="75" r="6" fill="#38bdd0" opacity="0.7"/>
+      <circle cx="120" cy="85" r="6" fill="#38bdd0" opacity="0.8"/>
+      <circle cx="170" cy="70" r="6" fill="#38bdd0" opacity="0.6"/>
 
-      <line x1="40" y1="30" x2="90" y2="20" stroke="#00d4ff" stroke-width="1" opacity="0.5"/>
-      <line x1="90" y1="20" x2="150" y2="35" stroke="#00d4ff" stroke-width="1" opacity="0.5"/>
-      <line x1="40" y1="30" x2="60" y2="75" stroke="#00d4ff" stroke-width="1" opacity="0.5"/>
-      <line x1="60" y1="75" x2="120" y2="85" stroke="#00d4ff" stroke-width="1" opacity="0.5"/>
-      <line x1="120" y1="85" x2="170" y2="70" stroke="#00d4ff" stroke-width="1" opacity="0.5"/>
-      <line x1="150" y1="35" x2="170" y2="70" stroke="#00d4ff" stroke-width="1" opacity="0.5"/>
-      <line x1="90" y1="20" x2="120" y2="85" stroke="#00d4ff" stroke-width="1" opacity="0.4"/>
+      <line x1="40" y1="30" x2="90" y2="20" stroke="#38bdd0" stroke-width="1" opacity="0.5"/>
+      <line x1="90" y1="20" x2="150" y2="35" stroke="#38bdd0" stroke-width="1" opacity="0.5"/>
+      <line x1="40" y1="30" x2="60" y2="75" stroke="#38bdd0" stroke-width="1" opacity="0.5"/>
+      <line x1="60" y1="75" x2="120" y2="85" stroke="#38bdd0" stroke-width="1" opacity="0.5"/>
+      <line x1="120" y1="85" x2="170" y2="70" stroke="#38bdd0" stroke-width="1" opacity="0.5"/>
+      <line x1="150" y1="35" x2="170" y2="70" stroke="#38bdd0" stroke-width="1" opacity="0.5"/>
+      <line x1="90" y1="20" x2="120" y2="85" stroke="#38bdd0" stroke-width="1" opacity="0.4"/>
     </svg>
 
     <span class="p-label">NCACT 2020</span>
@@ -697,33 +898,33 @@
 <section id="publications">
   <div class="section-wrap">
     <div class="sec-header">
-      <div class="sec-label">6. Publications</div>
+      <div class="sec-label">06 — Publications</div>
       <h2 class="sec-title">Research <span>Output</span></h2>
       <div class="sec-line"></div>
     </div>
 
     <div class="pub-list">
       <div class="pub-item">
-        <h3>Aperiodic exponent in higher-order human thalamus reflects burst vs. tonic modes of single neuron activity</h3>
-        <div class="pub-meta"><strong>Varisa, L.</strong>, et al. · Journal Name: TBD · 2026</div>
-        <span class="pub-badge">In Preparation</span>
-       <!-- <a href="https://www.biorxiv.org/content/10.64898/2026.03.05.709626v1" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin-top:8px; padding:6px 14px; font-size:0.8rem; font-weight:600; color:#fff; background-color:#04060d00; border-radius:4px; text-decoration:none;">View Paper</a> -->
+        <h3>A field-potential signature of pre-burst dynamics in human higher-order thalamic neurons</h3>
+        <div class="pub-meta"><strong>Varisa, L.</strong>, Nester, E., Bhattarai, B., Wrobel, Z., Rains, K. P., Hong, J., Suri, R., Lehnhoff, L. L., Harris, D. P., Vladimir, S., Choi, K., Schusse, C. M., Foldes, S. T., & Yang, A. I. · 2026</div>
+        <span class="pub-badge submitted">Preprint Submitted</span>
+       <!-- <a class="pub-link" href="https://www.biorxiv.org/content/10.64898/2026.03.05.709626v1" target="_blank" rel="noopener noreferrer">View Paper ↗</a> -->
       </div>
 
       <div class="pub-item">
         <h3>Subcortical Single Unit Coding Underlying Affective Flexibility in Humans</h3>
         <div class="pub-meta"><strong>Varisa, L.</strong>, et al. · Journal Name: TBD · 2026</div>
-        <span class="pub-badge">In Preparation</span>
-       <!-- <a href="https://www.biorxiv.org/content/10.64898/2026.03.05.709626v1" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin-top:8px; padding:6px 14px; font-size:0.8rem; font-weight:600; color:#fff; background-color:#04060d00; border-radius:4px; text-decoration:none;">View Paper</a> -->
+        <span class="pub-badge prep">In Preparation</span>
+       <!-- <a class="pub-link" href="https://www.biorxiv.org/content/10.64898/2026.03.05.709626v1" target="_blank" rel="noopener noreferrer">View Paper ↗</a> -->
       </div>
        <div class="pub-item">
 
         <h3>Dynamics and geometry of emotion and cognition: an interpretable model of individual human behavior</h3>
 <div class="pub-meta">
-Hong, J., Nester, E. M., <strong>Varisa, L.</strong>, Wrobel, Z., Rains, K. P., Umesh, T., Schneider, T. R., Lisanby, S. H., Roberts, N. A., Turaga, P., Brewer, G. A., & Yang, A. I. · Manuscript in Preparation · 2026
+Hong, J., Nester, E. M., <strong>Varisa, L.</strong>, Wrobel, Z., Rains, K. P., Umesh, T., Schneider, T. R., Lisanby, S. H., Roberts, N. A., Turaga, P., Brewer, G. A., & Yang, A. I. · 2026
 </div>
-<span class="pub-badge">Preprint</span>
-   <a href="https://www.biorxiv.org/content/10.64898/2026.09.08.749516v1.abstract" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin-top:8px; padding:6px 14px; font-size:0.8rem; font-weight:600; color:#fff; background-color:#04060d00; border-radius:4px; text-decoration:none;">View Paper</a>
+<span class="pub-badge preprint">Preprint</span>
+   <a class="pub-link" href="https://www.biorxiv.org/content/10.64898/2026.09.08.749516v1.abstract" target="_blank" rel="noopener noreferrer">View Paper ↗</a>
       
       </div>
 
@@ -732,8 +933,8 @@ Hong, J., Nester, E. M., <strong>Varisa, L.</strong>, Wrobel, Z., Rains, K. P., 
         <h3> Thalamocortical network dynamics in focal epilepsy: SEEG investigation
   </h3>
 <div class="pub-meta">Nester, E. M., Jayaram, M. A., Umesh, T., <strong>Varisa, L.</strong>, et al. · bioRxiv · 2026</div>
-  <span class="pub-badge">Preprint</span>
-   <a href="https://www.biorxiv.org/content/10.64898/2026.03.05.709626v1" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin-top:8px; padding:6px 14px; font-size:0.8rem; font-weight:600; color:#fff; background-color:#04060d00; border-radius:4px; text-decoration:none;">View Paper</a>
+  <span class="pub-badge preprint">Preprint</span>
+   <a class="pub-link" href="https://www.biorxiv.org/content/10.64898/2026.03.05.709626v1" target="_blank" rel="noopener noreferrer">View Paper ↗</a>
       
       </div>
       <div class="pub-item">
@@ -742,16 +943,16 @@ Hong, J., Nester, E. M., <strong>Varisa, L.</strong>, Wrobel, Z., Rains, K. P., 
     Theft Detection Sensing by IoT in Smart Grid
   </h3>
 <div class="pub-meta">N. S. M. Rao, M. Ramu, <strong>Varisa, L.</strong>, et al. · Wiley Book Chapter · 2023</div>
-  <span class="pub-badge">Published</span>
-   <a href="https://onlinelibrary.wiley.com/doi/10.1002/9781394167524.ch4" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin-top:8px; padding:6px 14px; font-size:0.8rem; font-weight:600; color:#fff; background-color:#04060d00; border-radius:4px; text-decoration:none;">View Paper</a>
+  <span class="pub-badge published">Published</span>
+   <a class="pub-link" href="https://onlinelibrary.wiley.com/doi/10.1002/9781394167524.ch4" target="_blank" rel="noopener noreferrer">View Paper ↗</a>
       
       </div>
       <div class="pub-item">
 
   <h3>Energy Metering and Billing Systems Using Arduino</h3>
 <div class="pub-meta">M. Ramu, <strong>Varisa, L.</strong>, et al. · Wiley Book Chapter · 2023</div>
-<span class="pub-badge">Published</span>
-<a href="https://onlinelibrary.wiley.com/doi/10.1002/9781394167524.ch5" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin-top:8px; padding:6px 14px; font-size:0.8rem; font-weight:600; color:#fff; background-color:#04060d00; border-radius:4px; text-decoration:none;">View Paper</a>
+<span class="pub-badge published">Published</span>
+<a class="pub-link" href="https://onlinelibrary.wiley.com/doi/10.1002/9781394167524.ch5" target="_blank" rel="noopener noreferrer">View Paper ↗</a>
 </div>
     </div>
   </div>
@@ -785,9 +986,10 @@ Hong, J., Nester, E. M., <strong>Varisa, L.</strong>, Wrobel, Z., Rains, K. P., 
         </div>
         <div class="cv-item">
           <div class="role">Research Assistant</div>
-          <div class="org">Jawaharlal Nehru Technological University</div>
+          <div class="org">Jawaharlal Institute of Technology</div>
           <div class="period">2021-2022</div>
           <div class="desc">Literature review and analysis on image and signal processing methods.</div>
+          <a class="dl-btn cv-main" href="PHD%20CV%20lvarisa.pdf" target="_blank" rel="noopener">↓ View / Download Full CV (PDF)</a>
         </div>
       </div>
       <div class="cv-col">
@@ -812,14 +1014,14 @@ Hong, J., Nester, E. M., <strong>Varisa, L.</strong>, Wrobel, Z., Rains, K. P., 
 
         <div class="cv-item">
           <div class="role">B.Tech. Electronics & Communications</div>
-          <div class="org">Gandhi Instituite of Technology and Management University</div>
+          <div class="org">Gandhi Institute of Technology and Management University</div>
           <div class="period">Graduated 2021</div>
           <div class="desc">Focused on signal processing, embedded systems, and computational methods, later transitioning into neural data science and intracranial signal analysis.</div>
+          <div class="desc" style="color: var(--cyan); margin-top: 4px;">Graduated in the top 3% of the class</div>
            <a class="dl-btn" href="Btech OD.pdf" download>↓ Download Certificate (PDF)</a>
         </div>
       </div>
     </div>
-    <!-- <a class="dl-btn" href="resume-1.pdf" download>↓ Download Full CV (PDF)</a> -->
     <!-- <a class="dl-btn" href="resume-1.pdf" download>↓ Download Full Resume (PDF)</a> -->
   
   </div>
@@ -948,7 +1150,7 @@ function drawBg() {
     train.spikes.forEach(s => {
       s.x -= train.vx;
       if (s.x < -4) { s.x = bgCanvas.width + 5; s.h = 5 + Math.random() * 9; }
-      bgCtx.fillStyle = 'rgba(0,255,280,0.1)';
+      bgCtx.fillStyle = 'rgba(56,189,208,0.12)';
       bgCtx.fillRect(s.x, train.y - s.h/2, 4, s.h);
     });
   });
@@ -964,7 +1166,7 @@ function drawBg() {
       const dist = Math.sqrt(dx * dx + dy * dy);
       if (dist < 120) {
         bgCtx.beginPath();
-        bgCtx.strokeStyle = `rgba(0,212,255,${0.4 * (1 - dist / 120)})`;
+        bgCtx.strokeStyle = `rgba(56,189,208,${0.4 * (1 - dist / 120)})`;
         bgCtx.lineWidth = 0.55;
         bgCtx.moveTo(nodes[i].x, nodes[i].y);
         bgCtx.lineTo(nodes[j].x, nodes[j].y);
@@ -973,7 +1175,7 @@ function drawBg() {
     }
     bgCtx.beginPath();
     bgCtx.arc(nodes[i].x, nodes[i].y, nodes[i].r, 0, Math.PI * 2);
-    bgCtx.fillStyle = 'rgba(0,212,255,0.5)';
+    bgCtx.fillStyle = 'rgba(56,189,208,0.5)';
     bgCtx.fill();
   }
   requestAnimationFrame(drawBg);
@@ -1008,7 +1210,7 @@ if (heroCanvas) {
         const d = Math.sqrt(dx * dx + dy * dy);
         if (d < 130) {
           hCtx.beginPath();
-          hCtx.strokeStyle = `rgba(0,212,255,${0.7 * (1 - d / 130)})`;
+          hCtx.strokeStyle = `rgba(56,189,208,${0.7 * (1 - d / 130)})`;
           hCtx.lineWidth = 1.5;
           hCtx.moveTo(hNodes[i].x, hNodes[i].y);
           hCtx.lineTo(hNodes[j].x, hNodes[j].y);
@@ -1017,12 +1219,12 @@ if (heroCanvas) {
       }
       hCtx.beginPath();
       hCtx.arc(hNodes[i].x, hNodes[i].y, hNodes[i].r, 0, Math.PI * 2);
-      hCtx.fillStyle = hNodes[i].spike ? 'rgba(0,255,255,0.9)' : 'rgba(0,255,255,0.8)';
+      hCtx.fillStyle = hNodes[i].spike ? 'rgba(56,189,208,0.95)' : 'rgba(56,189,208,0.85)';
       hCtx.fill();
       if (hNodes[i].spike) {
         hCtx.beginPath();
         hCtx.arc(hNodes[i].x, hNodes[i].y, hNodes[i].r + 5, 0, Math.PI * 2);
-        hCtx.strokeStyle = 'rgba(0,200,255,0.78)';
+        hCtx.strokeStyle = 'rgba(127,219,232,0.8)';
         hCtx.lineWidth = 1.5;
         hCtx.stroke();
       }
@@ -1031,6 +1233,30 @@ if (heroCanvas) {
   }
   drawHero();
 }
+
+
+
+
+/* ── Highlight current section in nav ── */
+const navLinks = [...document.querySelectorAll('.nav-links a')];
+const navObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+    }
+  });
+}, { rootMargin: '-40% 0px -55% 0px' });
+navLinks.forEach(a => {
+  const t = document.querySelector(a.getAttribute('href'));
+  if (t) navObserver.observe(t);
+});
+
+
+/* ── Fade in blocks as they scroll into view ── */
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revealObserver.unobserve(e.target); } });
+}, { threshold: 0.06 });
+document.querySelectorAll('.section-wrap > *').forEach(el => { el.classList.add('reveal'); revealObserver.observe(el); });
 
 
 
