@@ -373,6 +373,15 @@
   .nav-links a { white-space: nowrap; flex-shrink: 0; }
   @media (max-width: 1100px) { .nav-links a { padding: 0.45rem 0.6rem; } nav { padding: 0 1.25rem; } }
   @media (max-width: 900px) { .nav-logo { display: none; } .nav-links { justify-content: flex-start; } }
+
+  /* background timeline */
+  .timeline { max-width: 760px; }
+  .timeline .cv-item { padding-left: 1.75rem; }
+  .timeline .cv-item::after { bottom: -1.75rem; }
+  .cv-item .kind { font-size: 10.5px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-dim); margin-bottom: 2px; }
+  .section-wrap > .dl-btn { align-self: flex-start; }
+  /* soft teal glow at the top */
+  #bgCanvas { background: radial-gradient(ellipse 90% 60% at 50% 0%, rgba(56,189,208,0.16), rgba(56,189,208,0.05) 50%, transparent 100%); }
 </style>
 </head>
 <body>
@@ -383,11 +392,11 @@
   <a class="nav-logo" href="#hero">Lekha Varisa</a>
   <div class="nav-links">
     <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#posters">Posters</a>
     <a href="#current-work">Current Work</a>
     <a href="#skills">Skills</a>
     <a href="#labs">Labs</a>
-    <a href="#posters">Posters</a>
-    <a href="#publications">Publications</a>
     <a href="#cv">Background</a>
     <a href="#contact">Contact</a>
   </div>
@@ -461,268 +470,66 @@
   </div>
 </section>
 
-<!-- ═══ CURRENT WORK ═══ -->
-<section id="current-work">
+<!-- ═══ PUBLICATIONS ═══ -->
+<section id="publications">
   <div class="section-wrap">
     <div class="sec-header">
-      <div class="sec-label">02 — CURRENT WORK</div>
-      <h2 class="sec-title">Current <span>Responsibilities</span></h2>
+      <div class="sec-label">02 — Publications</div>
+      <h2 class="sec-title">Research <span>Output</span></h2>
       <div class="sec-line"></div>
     </div>
-    <div class="proj-list">
-      <div class="proj-item">
-        <div class="proj-num">01</div>
 
-        <div class="proj-body">
-          <h3>Single-Unit Spike Sorting &amp; Analysis</h3>
-          <p id="8q1x7m">Developed and maintained an automated spike-sorting pipeline using Osort, combined with manual curation for high-quality unit isolation. Performed downstream analyses including firing rate dynamics, inter-spike interval (ISI) distributions, and population-level representations to study neural activity during behavioral tasks.
-</p>
-          <div class="proj-techs">
-            <span class="tech-tag">MATLAB</span><span class="tech-tag">GLM</span>
-            <span class="tech-tag">Neural Data Analysis</span><span class="tech-tag">Spike Sorting</span><span class="tech-tag">Visualization</span><span class="tech-tag">PCA / UMAP</span>
-          </div>
-        </div>
-      </div>
-      <div class="proj-item">
-        <div class="proj-num">02</div>
-        <div class="proj-body">
-         <h3>iEEG Preprocessing Pipeline</h3>
-          <p>Designed and implemented a scalable pipeline for preprocessing intracranial EEG recordings, incorporating artifact rejection (bad channel detection, line noise filtering), referencing (bipolar), event alignment (TTL-based), and time-frequency analysis for neural decoding and statistical modeling..</p>
-          <div class="proj-techs">
-            <span class="tech-tag">MATLAB</span><span class="tech-tag">Signal Preprocessing</span><span class="tech-tag">Visualization</span>
-          </div>
-        </div>
-      </div>
-      <div class="proj-item">
-        <div class="proj-num">03</div>
-        <div class="proj-body">
-          <h3>Aperiodic exponent in higher-order human thalamus during burst vs. tonic modes of single neuron activity</h3>
-          <p>The aperiodic component of the local field potential (LFP) - specifically its exponent - has emerged as a putative marker of excitation–inhibition (E:I) balance. However, there is scarce data on the single-neuron correlates of aperiodic exponent(AE) dynamics. We focused on neuronal bursting in the human pulvinar, the underlying E:I dynamics of which has been well characterized in animal.</p>
-          <div class="proj-techs">
-             <span class="tech-tag">Hilbert Transform</span><span class="tech-tag">Mixed Effects Modelling</span>
-            <span class="tech-tag">Co-bursting</span> <span class="tech-tag">CCH Analysis</span>
-           
-          </div>
-        </div>
-
-      </div>
-      <div class="proj-item">
-        <div class="proj-num">04</div>
-        <div class="proj-body">
-          <h3>Affective Task-Switching Task-Design</h3>
-          <p>Modified and extended an existing affective task-switching paradigm by developing a controlled variant to isolate emotional interference effects. Implemented TTL-based event synchronization and generated structured behavioral and metadata pipelines to ensure precise alignment between neural recordings and task events.</p>
-          <div class="proj-techs">
-            <span class="tech-tag">Psychtoolbox</span><span class="tech-tag">Experimental Design</span>
-            <span class="tech-tag">Neuralynx</span> <span class="tech-tag">Behavioral Analysis</span>
-          </div>
-        </div>
+    <div class="pub-list">
+      <div class="pub-item">
+        <h3>A field-potential signature of pre-burst dynamics in human higher-order thalamic neurons</h3>
+        <div class="pub-meta"><strong>Varisa, L.</strong>, Nester, E., Bhattarai, B., Sridharan, A., Rains, K. P., Wrobel, Z., Hong, J., Suri, R., Lehnhoff, L. L., Harris, D. P., Vladimir, S., Choi, K., Schusse, C. M., Mirzadeh, Z., Foldes, S. T., & Yang, A. I. · 2026</div>
+        <span class="pub-badge preprint">Preprint</span>
+        <a class="pub-link" href="https://www.biorxiv.org/content/10.64898/2026.11.13.766342v1" target="_blank" rel="noopener noreferrer">View Paper ↗</a>
       </div>
 
-      <div class="proj-item">
-        <div class="proj-num">05</div>
-        <div class="proj-body">
-          <h3>Metadata Generation</h3>
-          <p>Developed a metadata generation pipeline to remap Neuralynx channel configurations and integrate multiple clinical data sources into a standardized structure. Organized multimodal datasets into a unified, analysis-ready format to enable efficient data access, visualization, and cross-session analysis.</p>
-          <div class="proj-techs">
-            <span class="tech-tag">MATLAB</span><span class="tech-tag">Data Structuring</span><span class="tech-tag">Automation</span>
-            <span class="tech-tag">Data Integration</span><span class="tech-tag">Visualization</span>
-          </div>
-        </div>
+      <div class="pub-item">
+        <h3>Subcortical Single Unit Coding Underlying Affective Flexibility in Humans</h3>
+        <div class="pub-meta"><strong>Varisa, L.</strong>, et al. · Journal Name: TBD · 2026</div>
+        <span class="pub-badge prep">In Preparation</span>
+       <!-- <a class="pub-link" href="https://www.biorxiv.org/content/10.64898/2026.03.05.709626v1" target="_blank" rel="noopener noreferrer">View Paper ↗</a> -->
       </div>
+       <div class="pub-item">
 
-      <div class="proj-item">
-        <div class="proj-num">06</div>
-        <div class="proj-body">
-          <h3>Task Implementation in Patient Cohorts</h3>
-          <p>Deployed the experimental task paradigm in clinical patient cohorts during intracranial recording sessions, ensuring precise stimulus delivery and TTL-synchronized acquisition of neural and behavioral data. Maintained experimental consistency across sessions in a clinical environment to support robust downstream analysis.</p>
-          <div class="proj-techs">
-            <span class="tech-tag">Neuralynx</span><span class="tech-tag">TTL Synchronization</span>
-            <span class="tech-tag">Experimental Execution</span> <span class="tech-tag">Clinical Data Acquisition</span>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ═══ SKILLS ═══ -->
-<section id="skills">
-  <div class="section-wrap">
-    <div class="sec-header">
-      <div class="sec-label">03 — Skills &amp; Tools</div>
-      <h2 class="sec-title">Technical <span>Expertise</span></h2>
-      <div class="sec-line"></div>
-    </div>
-    <div class="skills-grid">
-
-  <div class="skill-group">
-    <h3>Programming</h3>
-    <div class="skill-item"><span class="skill-name">Python</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div></div>
-    <div class="skill-item"><span class="skill-name">MATLAB</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="95"></div></div></div>
-    <div class="skill-item"><span class="skill-name">R</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="65"></div></div></div>
-    <div class="skill-item"><span class="skill-name">C / C++</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="40"></div></div></div>
-  </div>
-
-  <div class="skill-group">
-    <h3>Neural Data / Electrophysiology</h3>
-    <div class="skill-item"><span class="skill-name">Spike Sorting (Osort / Kilosort)</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div></div>
-    <div class="skill-item"><span class="skill-name">Intracranial EEG (iEEG / SEEG)</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="88"></div></div></div>
-    <div class="skill-item"><span class="skill-name">LFP Analysis</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="80"></div></div></div>
-    <div class="skill-item"><span class="skill-name">Time-Frequency Analysis</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="90"></div></div></div>
-    <div class="skill-item"><span class="skill-name">Behavioral Alignment / TTL Sync</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="75"></div></div></div>
-    <div class="skill-item"><span class="skill-name">Neural Decoding</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="80"></div></div></div>
-  </div>
-
-  <div class="skill-group">
-    <h3>Neuro Tools</h3>
-    <div class="skill-item"><span class="skill-name">MNE-Python</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="90"></div></div></div>
-    <div class="skill-item"><span class="skill-name">Kilosort</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div></div>
-    <div class="skill-item"><span class="skill-name">EEGLAB</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="80"></div></div></div>
-    <div class="skill-item"><span class="skill-name">FieldTrip</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="75"></div></div></div>
-    <div class="skill-item"><span class="skill-name">Neuralynx Systems</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div></div>
-  </div>
-
-  <div class="skill-group">
-    <h3>Data Science / Machine Learning</h3>
-    <div class="skill-item"><span class="skill-name">scikit-learn</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="88"></div></div></div>
-    <div class="skill-item"><span class="skill-name">PyTorch</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="75"></div></div></div>
-    <div class="skill-item"><span class="skill-name">GLMs / Statistical Modeling</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div></div>
-    <div class="skill-item"><span class="skill-name">Signal Processing</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="95"></div></div></div>
-    <div class="skill-item"><span class="skill-name">PCA / UMAP / Dimensionality Reduction</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="80"></div></div></div>
-  </div>
-
-  <div class="skill-group">
-    <h3>Engineering & Systems</h3>
-    <div class="skill-item"><span class="skill-name">Circuit Design</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="70"></div></div></div>
-    <div class="skill-item"><span class="skill-name">Embedded Systems</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="65"></div></div></div>
-    <div class="skill-item"><span class="skill-name">Linux / HPC</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div></div>
-    <div class="skill-item"><span class="skill-name">Git / Docker</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="80"></div></div></div>
-  </div>
-
-  <div class="skill-group">
-  <h3>Statistical Modeling & Neural Data Analysis</h3>
-
-  <div class="skill-item">
-    <span class="skill-name">Generalized Linear Models (GLM)</span>
-    <div class="skill-bar-wrap"><div class="skill-bar" data-width="92"></div></div>
-  </div>
-
-  <div class="skill-item">
-    <span class="skill-name">Hypothesis Testing (t-test, ANOVA)</span>
-    <div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div>
-  </div>
-
-  <div class="skill-item">
-    <span class="skill-name">Permutation Testing</span>
-    <div class="skill-bar-wrap"><div class="skill-bar" data-width="80"></div></div>
-  </div>
-
-  <div class="skill-item">
-    <span class="skill-name">Neural Decoding / Classification Models</span>
-    <div class="skill-bar-wrap"><div class="skill-bar" data-width="88"></div></div>
-  </div>
-
-  <div class="skill-item">
-    <span class="skill-name">Information-Theoretic Analysis</span>
-    <div class="skill-bar-wrap"><div class="skill-bar" data-width="75"></div></div>
-  </div>
+        <h3>Dynamics and geometry of emotion and cognition: an interpretable model of individual human behavior</h3>
+<div class="pub-meta">
+Hong, J., Nester, E. M., <strong>Varisa, L.</strong>, Wrobel, Z., Rains, K. P., Umesh, T., Schneider, T. R., Lisanby, S. H., Roberts, N. A., Turaga, P., Brewer, G. A., & Yang, A. I. · 2026
 </div>
-  <div class="skill-group">
-  <h3>Software & Engineering Tools</h3>
+<span class="pub-badge preprint">Preprint</span>
+   <a class="pub-link" href="https://www.biorxiv.org/content/10.64898/2026.09.08.749516v1.abstract" target="_blank" rel="noopener noreferrer">View Paper ↗</a>
+      
+      </div>
 
-  <div class="skill-item">
-    <span class="skill-name">Jupyter Notebooks</span>
-    <div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div>
-  </div>
+      <div class="pub-item">
 
-  <div class="skill-item">
-    <span class="skill-name">NumPy / SciPy / Pandas</span>
-    <div class="skill-bar-wrap"><div class="skill-bar" data-width="88"></div></div>
-  </div>
+        <h3> Thalamocortical network dynamics in focal epilepsy: SEEG investigation
+  </h3>
+<div class="pub-meta">Nester, E. M., Jayaram, M. A., Umesh, T., <strong>Varisa, L.</strong>, et al. · bioRxiv · 2026</div>
+  <span class="pub-badge preprint">Preprint</span>
+   <a class="pub-link" href="https://www.biorxiv.org/content/10.64898/2026.03.05.709626v1" target="_blank" rel="noopener noreferrer">View Paper ↗</a>
+      
+      </div>
+      <div class="pub-item">
 
-  <div class="skill-item">
-    <span class="skill-name">SQL (Data Querying)</span>
-    <div class="skill-bar-wrap"><div class="skill-bar" data-width="60"></div></div>
-  </div>
+        <h3>
+    Theft Detection Sensing by IoT in Smart Grid
+  </h3>
+<div class="pub-meta">N. S. M. Rao, M. Ramu, <strong>Varisa, L.</strong>, et al. · Wiley Book Chapter · 2023</div>
+  <span class="pub-badge published">Published</span>
+   <a class="pub-link" href="https://onlinelibrary.wiley.com/doi/10.1002/9781394167524.ch4" target="_blank" rel="noopener noreferrer">View Paper ↗</a>
+      
+      </div>
+      <div class="pub-item">
 
-  <div class="skill-item">
-    <span class="skill-name">High-Performance Computing (HPC)</span>
-    <div class="skill-bar-wrap"><div class="skill-bar" data-width="80"></div></div>
-  </div>
-
-  <div class="skill-item">
-    <span class="skill-name">Parallel Computing (MATLAB / Python)</span>
-    <div class="skill-bar-wrap"><div class="skill-bar" data-width="75"></div></div>
-  </div>
-
+  <h3>Energy Metering and Billing Systems Using Arduino</h3>
+<div class="pub-meta">M. Ramu, <strong>Varisa, L.</strong>, et al. · Wiley Book Chapter · 2023</div>
+<span class="pub-badge published">Published</span>
+<a class="pub-link" href="https://onlinelibrary.wiley.com/doi/10.1002/9781394167524.ch5" target="_blank" rel="noopener noreferrer">View Paper ↗</a>
 </div>
-</div>
-  </div>
-</section>
-
-<!-- LAB AFFILIATIONS -->
-<section id="labs">
-  <div class="section-wrap">
-    <div class="sec-header">
-      <div class="sec-label">04 — Lab Affiliations</div>
-      <h2 class="sec-title">Where I've <span>Worked</span></h2>
-      <div class="sec-line"></div>
-    </div>
-    <div class="lab-grid">
-      <div class="lab-card">
-        <div class="lab-header">
-          <div class="lab-icon">🏥</div>
-          <div class="lab-title">
-            <h3>Yang-laboratory; Barrow Neurological Institute</h3>
-            <div class="lab-pi">PI: Dr. Andrew I. Yang</div>
-            <div class="location">Location: Phoenix, AZ</div>
-            
-            <div class="lab-period">2024 - Present </div>
-             <div class="lab-period"> Senior Research Associate</div>
-          </div>
-        </div>
-        
-        <div class="lab-desc">Lead human single-unit and SEEG/iEEG research in epilepsy patients, from behavioral task design and recordings to analysis of emotion–cognition dynamics in the pulvinar, amygdala and hippocampus.</div>
-        <div class="lab-links">
-          <a class="lab-link" href="https://www.barrowneuro.org/for-physicians-researchers/research/research-programs-labs/neurosurgery-research/yang-laboratory/" target="_blank">🌐 Lab Website</a>
-          <!-- <a class="lab-link" href="https://github.com/LekhaVarisa" target="_blank">⬡ GitHub</a> -->
-        </div>
-      </div>
-      <div class="lab-card">
-        <div class="lab-header">
-          <div class="lab-icon">🎓</div>
-          <div class="lab-title">
-            <h3>Arizona State University</h3>
-            <div class="lab-pi">PI: Dr. Antonia Papandreou-Suppappola</div>
-            <div class="lab-period">2022 - 2024 · Graduate Research Assistant</div>
-          </div>
-        </div>
-        <div class="lab-desc">Delivered consistent, high-quality feedback on student assignments for EEE 203: Signals and Systems I within a one-week turnaround, while managing grading workflows, coordinating schedules, and supporting efficient course operations.</div>
-        <div class="lab-links">
-          <!-- <a class="lab-link" href="#" target="_blank">🌐 Lab Website</a> -->
-          <!-- <a class="lab-link" href="https://github.com/LekhaVarisa" target="_blank">⬡ GitHub</a> -->
-        </div>
-      </div>
-      <div class="lab-card">
-        <div class="lab-header">
-          <div class="lab-icon">🔬</div>
-          <div class="lab-title">
-            <h3>Jawaharlal Institute of Technology</h3>
-            <div class="lab-pi">PI: Dr. Ch. Srinivasa Rao</div>
-            <div class="lab-period">2021 - 2022</div>
-            
-             <div class="lab-period"> Research Assistant</div>
-          </div>
-        </div>
-        <div class="lab-desc">Learned 1-D and 2-D signal transform methods and contributed to the literature review.</div>
-        <div class="lab-links">
-          <!-- <a class="lab-link" href="Research Assistantship letter" target="_blank">🌐 Research Assistantship letter</a>  -->
-          <!-- a class="dl-btn" href="Research Assistantship letter.pdf" download> Download Letter (PDF)</a>
-
-          <!-- <a class="lab-link" href="https://github.com/LekhaVarisa" target="_blank">⬡ GitHub</a> -->
-        </div>
-      </div>
     </div>
   </div>
 </section>
@@ -731,7 +538,7 @@
 <section id="posters">
   <div class="section-wrap">
     <div class="sec-header">
-      <div class="sec-label">05 — Conference Posters</div>
+      <div class="sec-label">03 — Conference Posters</div>
       <h2 class="sec-title">Presented <span>Work</span></h2>
       <div class="sec-line"></div>
     </div>
@@ -894,66 +701,268 @@
   </div>
 </section>
 
-<!-- ═══ PUBLICATIONS ═══ -->
-<section id="publications">
+<!-- ═══ CURRENT WORK ═══ -->
+<section id="current-work">
   <div class="section-wrap">
     <div class="sec-header">
-      <div class="sec-label">06 — Publications</div>
-      <h2 class="sec-title">Research <span>Output</span></h2>
+      <div class="sec-label">04 — CURRENT WORK</div>
+      <h2 class="sec-title">Current <span>Responsibilities</span></h2>
       <div class="sec-line"></div>
     </div>
+    <div class="proj-list">
+      <div class="proj-item">
+        <div class="proj-num">01</div>
 
-    <div class="pub-list">
-      <div class="pub-item">
-        <h3>A field-potential signature of pre-burst dynamics in human higher-order thalamic neurons</h3>
-        <div class="pub-meta"><strong>Varisa, L.</strong>, Nester, E., Bhattarai, B., Wrobel, Z., Rains, K. P., Hong, J., Suri, R., Lehnhoff, L. L., Harris, D. P., Vladimir, S., Choi, K., Schusse, C. M., Foldes, S. T., & Yang, A. I. · 2026</div>
-        <span class="pub-badge preprint">Preprint</span>
-        <a class="pub-link" href="https://www.biorxiv.org/content/10.64898/2026.11.13.766342v1" target="_blank" rel="noopener noreferrer">View Paper ↗</a>
+        <div class="proj-body">
+          <h3>Single-Unit Spike Sorting &amp; Analysis</h3>
+          <p id="8q1x7m">Developed and maintained an automated spike-sorting pipeline using Osort, combined with manual curation for high-quality unit isolation. Performed downstream analyses including firing rate dynamics, inter-spike interval (ISI) distributions, and population-level representations to study neural activity during behavioral tasks.
+</p>
+          <div class="proj-techs">
+            <span class="tech-tag">MATLAB</span><span class="tech-tag">GLM</span>
+            <span class="tech-tag">Neural Data Analysis</span><span class="tech-tag">Spike Sorting</span><span class="tech-tag">Visualization</span><span class="tech-tag">PCA / UMAP</span>
+          </div>
+        </div>
+      </div>
+      <div class="proj-item">
+        <div class="proj-num">02</div>
+        <div class="proj-body">
+         <h3>iEEG Preprocessing Pipeline</h3>
+          <p>Designed and implemented a scalable pipeline for preprocessing intracranial EEG recordings, incorporating artifact rejection (bad channel detection, line noise filtering), referencing (bipolar), event alignment (TTL-based), and time-frequency analysis for neural decoding and statistical modeling.</p>
+          <div class="proj-techs">
+            <span class="tech-tag">MATLAB</span><span class="tech-tag">Signal Preprocessing</span><span class="tech-tag">Visualization</span>
+          </div>
+        </div>
+      </div>
+      <div class="proj-item">
+        <div class="proj-num">03</div>
+        <div class="proj-body">
+          <h3>Aperiodic exponent in higher-order human thalamus during burst vs. tonic modes of single neuron activity</h3>
+          <p>The aperiodic component of the local field potential (LFP) - specifically its exponent - has emerged as a putative marker of excitation–inhibition (E:I) balance. However, there is scarce data on the single-neuron correlates of aperiodic exponent(AE) dynamics. We focused on neuronal bursting in the human pulvinar, the underlying E:I dynamics of which has been well characterized in animals.</p>
+          <div class="proj-techs">
+             <span class="tech-tag">Hilbert Transform</span><span class="tech-tag">Mixed Effects Modelling</span>
+            <span class="tech-tag">Co-bursting</span> <span class="tech-tag">CCH Analysis</span>
+           
+          </div>
+        </div>
+
+      </div>
+      <div class="proj-item">
+        <div class="proj-num">04</div>
+        <div class="proj-body">
+          <h3>Affective Task-Switching Task-Design</h3>
+          <p>Modified and extended an existing affective task-switching paradigm by developing a controlled variant to isolate emotional interference effects. Implemented TTL-based event synchronization and generated structured behavioral and metadata pipelines to ensure precise alignment between neural recordings and task events.</p>
+          <div class="proj-techs">
+            <span class="tech-tag">Psychtoolbox</span><span class="tech-tag">Experimental Design</span>
+            <span class="tech-tag">Neuralynx</span> <span class="tech-tag">Behavioral Analysis</span>
+          </div>
+        </div>
       </div>
 
-      <div class="pub-item">
-        <h3>Subcortical Single Unit Coding Underlying Affective Flexibility in Humans</h3>
-        <div class="pub-meta"><strong>Varisa, L.</strong>, et al. · Journal Name: TBD · 2026</div>
-        <span class="pub-badge prep">In Preparation</span>
-       <!-- <a class="pub-link" href="https://www.biorxiv.org/content/10.64898/2026.03.05.709626v1" target="_blank" rel="noopener noreferrer">View Paper ↗</a> -->
+      <div class="proj-item">
+        <div class="proj-num">05</div>
+        <div class="proj-body">
+          <h3>Metadata Generation</h3>
+          <p>Developed a metadata generation pipeline to remap Neuralynx channel configurations and integrate multiple clinical data sources into a standardized structure. Organized multimodal datasets into a unified, analysis-ready format to enable efficient data access, visualization, and cross-session analysis.</p>
+          <div class="proj-techs">
+            <span class="tech-tag">MATLAB</span><span class="tech-tag">Data Structuring</span><span class="tech-tag">Automation</span>
+            <span class="tech-tag">Data Integration</span><span class="tech-tag">Visualization</span>
+          </div>
+        </div>
       </div>
-       <div class="pub-item">
 
-        <h3>Dynamics and geometry of emotion and cognition: an interpretable model of individual human behavior</h3>
-<div class="pub-meta">
-Hong, J., Nester, E. M., <strong>Varisa, L.</strong>, Wrobel, Z., Rains, K. P., Umesh, T., Schneider, T. R., Lisanby, S. H., Roberts, N. A., Turaga, P., Brewer, G. A., & Yang, A. I. · 2026
+      <div class="proj-item">
+        <div class="proj-num">06</div>
+        <div class="proj-body">
+          <h3>Task Implementation in Patient Cohorts</h3>
+          <p>Deployed the experimental task paradigm in clinical patient cohorts during intracranial recording sessions, ensuring precise stimulus delivery and TTL-synchronized acquisition of neural and behavioral data. Maintained experimental consistency across sessions in a clinical environment to support robust downstream analysis.</p>
+          <div class="proj-techs">
+            <span class="tech-tag">Neuralynx</span><span class="tech-tag">TTL Synchronization</span>
+            <span class="tech-tag">Experimental Execution</span> <span class="tech-tag">Clinical Data Acquisition</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SKILLS ═══ -->
+<section id="skills">
+  <div class="section-wrap">
+    <div class="sec-header">
+      <div class="sec-label">05 — Skills &amp; Tools</div>
+      <h2 class="sec-title">Technical <span>Expertise</span></h2>
+      <div class="sec-line"></div>
+    </div>
+    <div class="skills-grid">
+
+  <div class="skill-group">
+    <h3>Programming</h3>
+    <div class="skill-item"><span class="skill-name">Python</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div></div>
+    <div class="skill-item"><span class="skill-name">MATLAB</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="95"></div></div></div>
+    <div class="skill-item"><span class="skill-name">R</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="65"></div></div></div>
+    <div class="skill-item"><span class="skill-name">C / C++</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="40"></div></div></div>
+  </div>
+
+  <div class="skill-group">
+    <h3>Neural Data / Electrophysiology</h3>
+    <div class="skill-item"><span class="skill-name">Spike Sorting (Osort / Kilosort)</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div></div>
+    <div class="skill-item"><span class="skill-name">Intracranial EEG (iEEG / SEEG)</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="88"></div></div></div>
+    <div class="skill-item"><span class="skill-name">LFP Analysis</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="80"></div></div></div>
+    <div class="skill-item"><span class="skill-name">Time-Frequency Analysis</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="90"></div></div></div>
+    <div class="skill-item"><span class="skill-name">Behavioral Alignment / TTL Sync</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="75"></div></div></div>
+    <div class="skill-item"><span class="skill-name">Neural Decoding</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="80"></div></div></div>
+  </div>
+
+  <div class="skill-group">
+    <h3>Neuro Tools</h3>
+    <div class="skill-item"><span class="skill-name">MNE-Python</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="90"></div></div></div>
+    <div class="skill-item"><span class="skill-name">Kilosort</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div></div>
+    <div class="skill-item"><span class="skill-name">EEGLAB</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="80"></div></div></div>
+    <div class="skill-item"><span class="skill-name">FieldTrip</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="75"></div></div></div>
+    <div class="skill-item"><span class="skill-name">Neuralynx Systems</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div></div>
+  </div>
+
+  <div class="skill-group">
+    <h3>Data Science / Machine Learning</h3>
+    <div class="skill-item"><span class="skill-name">scikit-learn</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="88"></div></div></div>
+    <div class="skill-item"><span class="skill-name">PyTorch</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="75"></div></div></div>
+    <div class="skill-item"><span class="skill-name">GLMs / Statistical Modeling</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div></div>
+    <div class="skill-item"><span class="skill-name">Signal Processing</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="95"></div></div></div>
+    <div class="skill-item"><span class="skill-name">PCA / UMAP / Dimensionality Reduction</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="80"></div></div></div>
+  </div>
+
+  <div class="skill-group">
+    <h3>Engineering & Systems</h3>
+    <div class="skill-item"><span class="skill-name">Circuit Design</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="70"></div></div></div>
+    <div class="skill-item"><span class="skill-name">Embedded Systems</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="65"></div></div></div>
+    <div class="skill-item"><span class="skill-name">Linux / HPC</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div></div>
+    <div class="skill-item"><span class="skill-name">Git / Docker</span><div class="skill-bar-wrap"><div class="skill-bar" data-width="80"></div></div></div>
+  </div>
+
+  <div class="skill-group">
+  <h3>Statistical Modeling & Neural Data Analysis</h3>
+
+  <div class="skill-item">
+    <span class="skill-name">Generalized Linear Models (GLM)</span>
+    <div class="skill-bar-wrap"><div class="skill-bar" data-width="92"></div></div>
+  </div>
+
+  <div class="skill-item">
+    <span class="skill-name">Hypothesis Testing (t-test, ANOVA)</span>
+    <div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div>
+  </div>
+
+  <div class="skill-item">
+    <span class="skill-name">Permutation Testing</span>
+    <div class="skill-bar-wrap"><div class="skill-bar" data-width="80"></div></div>
+  </div>
+
+  <div class="skill-item">
+    <span class="skill-name">Neural Decoding / Classification Models</span>
+    <div class="skill-bar-wrap"><div class="skill-bar" data-width="88"></div></div>
+  </div>
+
+  <div class="skill-item">
+    <span class="skill-name">Information-Theoretic Analysis</span>
+    <div class="skill-bar-wrap"><div class="skill-bar" data-width="75"></div></div>
+  </div>
 </div>
-<span class="pub-badge preprint">Preprint</span>
-   <a class="pub-link" href="https://www.biorxiv.org/content/10.64898/2026.09.08.749516v1.abstract" target="_blank" rel="noopener noreferrer">View Paper ↗</a>
-      
-      </div>
+  <div class="skill-group">
+  <h3>Software & Engineering Tools</h3>
 
-      <div class="pub-item">
+  <div class="skill-item">
+    <span class="skill-name">Jupyter Notebooks</span>
+    <div class="skill-bar-wrap"><div class="skill-bar" data-width="85"></div></div>
+  </div>
 
-        <h3> Thalamocortical network dynamics in focal epilepsy: SEEG investigation
-  </h3>
-<div class="pub-meta">Nester, E. M., Jayaram, M. A., Umesh, T., <strong>Varisa, L.</strong>, et al. · bioRxiv · 2026</div>
-  <span class="pub-badge preprint">Preprint</span>
-   <a class="pub-link" href="https://www.biorxiv.org/content/10.64898/2026.03.05.709626v1" target="_blank" rel="noopener noreferrer">View Paper ↗</a>
-      
-      </div>
-      <div class="pub-item">
+  <div class="skill-item">
+    <span class="skill-name">NumPy / SciPy / Pandas</span>
+    <div class="skill-bar-wrap"><div class="skill-bar" data-width="88"></div></div>
+  </div>
 
-        <h3>
-    Theft Detection Sensing by IoT in Smart Grid
-  </h3>
-<div class="pub-meta">N. S. M. Rao, M. Ramu, <strong>Varisa, L.</strong>, et al. · Wiley Book Chapter · 2023</div>
-  <span class="pub-badge published">Published</span>
-   <a class="pub-link" href="https://onlinelibrary.wiley.com/doi/10.1002/9781394167524.ch4" target="_blank" rel="noopener noreferrer">View Paper ↗</a>
-      
-      </div>
-      <div class="pub-item">
+  <div class="skill-item">
+    <span class="skill-name">SQL (Data Querying)</span>
+    <div class="skill-bar-wrap"><div class="skill-bar" data-width="60"></div></div>
+  </div>
 
-  <h3>Energy Metering and Billing Systems Using Arduino</h3>
-<div class="pub-meta">M. Ramu, <strong>Varisa, L.</strong>, et al. · Wiley Book Chapter · 2023</div>
-<span class="pub-badge published">Published</span>
-<a class="pub-link" href="https://onlinelibrary.wiley.com/doi/10.1002/9781394167524.ch5" target="_blank" rel="noopener noreferrer">View Paper ↗</a>
+  <div class="skill-item">
+    <span class="skill-name">High-Performance Computing (HPC)</span>
+    <div class="skill-bar-wrap"><div class="skill-bar" data-width="80"></div></div>
+  </div>
+
+  <div class="skill-item">
+    <span class="skill-name">Parallel Computing (MATLAB / Python)</span>
+    <div class="skill-bar-wrap"><div class="skill-bar" data-width="75"></div></div>
+  </div>
+
 </div>
+</div>
+  </div>
+</section>
+
+<!-- LAB AFFILIATIONS -->
+<section id="labs">
+  <div class="section-wrap">
+    <div class="sec-header">
+      <div class="sec-label">06 — Lab Affiliations</div>
+      <h2 class="sec-title">Where I've <span>Worked</span></h2>
+      <div class="sec-line"></div>
+    </div>
+    <div class="lab-grid">
+      <div class="lab-card">
+        <div class="lab-header">
+          <div class="lab-icon">🏥</div>
+          <div class="lab-title">
+            <h3>Yang-laboratory; Barrow Neurological Institute</h3>
+            <div class="lab-pi">PI: Dr. Andrew I. Yang</div>
+            <div class="location">Location: Phoenix, AZ</div>
+            
+            <div class="lab-period">2024 - Present </div>
+             <div class="lab-period"> Senior Research Associate</div>
+          </div>
+        </div>
+        
+        <div class="lab-desc">Lead human single-unit and SEEG/iEEG research in epilepsy patients, from behavioral task design and recordings to analysis of emotion–cognition dynamics in the pulvinar, amygdala and hippocampus.</div>
+        <div class="lab-links">
+          <a class="lab-link" href="https://www.barrowneuro.org/for-physicians-researchers/research/research-programs-labs/neurosurgery-research/yang-laboratory/" target="_blank">🌐 Lab Website</a>
+          <!-- <a class="lab-link" href="https://github.com/LekhaVarisa" target="_blank">⬡ GitHub</a> -->
+        </div>
+      </div>
+      <div class="lab-card">
+        <div class="lab-header">
+          <div class="lab-icon">🎓</div>
+          <div class="lab-title">
+            <h3>Arizona State University</h3>
+            <div class="lab-pi">PI: Dr. Antonia Papandreou-Suppappola</div>
+            <div class="lab-period">2022 - 2024 · Graduate Research Assistant</div>
+          </div>
+        </div>
+        <div class="lab-desc">Delivered consistent, high-quality feedback on student assignments for EEE 203: Signals and Systems I within a one-week turnaround, while managing grading workflows, coordinating schedules, and supporting efficient course operations.</div>
+        <div class="lab-links">
+          <!-- <a class="lab-link" href="#" target="_blank">🌐 Lab Website</a> -->
+          <!-- <a class="lab-link" href="https://github.com/LekhaVarisa" target="_blank">⬡ GitHub</a> -->
+        </div>
+      </div>
+      <div class="lab-card">
+        <div class="lab-header">
+          <div class="lab-icon">🔬</div>
+          <div class="lab-title">
+            <h3>Jawaharlal Institute of Technology</h3>
+            <div class="lab-pi">PI: Dr. Ch. Srinivasa Rao</div>
+            <div class="lab-period">2021 - 2022</div>
+            
+             <div class="lab-period"> Research Assistant</div>
+          </div>
+        </div>
+        <div class="lab-desc">Learned 1-D and 2-D signal transform methods and contributed to the literature review.</div>
+        <div class="lab-links">
+          <!-- <a class="lab-link" href="Research Assistantship letter" target="_blank">🌐 Research Assistantship letter</a>  -->
+          <!-- a class="dl-btn" href="Research Assistantship letter.pdf" download> Download Letter (PDF)</a>
+
+          <!-- <a class="lab-link" href="https://github.com/LekhaVarisa" target="_blank">⬡ GitHub</a> -->
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -966,59 +975,49 @@ Hong, J., Nester, E. M., <strong>Varisa, L.</strong>, Wrobel, Z., Rains, K. P., 
       <h2 class="sec-title">My <span>Background</span></h2>
       <div class="sec-line"></div>
     </div>
-    <div class="cv-cols">
-      <div class="cv-col">
-        <h3>Experience</h3>
+    <div class="timeline">
         <div class="cv-item">
-          <div class="role">Senior Research Associate</div>
-          <div class="org">Barrow Neurological Institute | Dignity Health </div>
-          <div class="period">2024 - Present</div>
-          <div class="desc">iEEG data preprocessing, single-unit analysis, affective task-switching paradigms, epilepsy cohort studies.</div>
-        </div>
-        <div class="cv-item">
-          <div class="role">Graduate Research Assistant</div>
-          <div class="org"> Arizona state University</div>
-         
-          <div class="period">2023 - 2024</div>
-           <div class="desc">Supported Signals and Systems and Time-Frequency Signal Processing courses through grading, coursework assistance, and student mentoring.</div>
-        
-          <div class="desc"></div>
-        </div>
-        <div class="cv-item">
-          <div class="role">Research Assistant</div>
-          <div class="org">Jawaharlal Institute of Technology</div>
-          <div class="period">2021-2022</div>
-          <div class="desc">Literature review and analysis on image and signal processing methods.</div>
-          <a class="dl-btn cv-main" href="PHD%20CV%20lvarisa.pdf" target="_blank" rel="noopener">View Full CV (PDF) ↗</a>
-        </div>
-      </div>
-      <div class="cv-col">
-        <h3>Education</h3>
-        <div class="cv-item">
-          <div class="role">MicroMasters in Business Administration</div>
-          <div class="org">Indian Institute of Management Bangalore (Online)</div>
-          <div class="period">Graduated 2026</div>
-<div class="desc"> Focus on data-driven decision-making, business analytics, and operations management with quantitative and analytical frameworks.</div>
-    <div class="desc" style="color: var(--cyan); margin-top: 4px;">→ Complements PhD plans by bridging technical neuroscience research with business & translational strategy for neurotech/BCI applications.</div>
-   
-        </div>
-        <div class="cv-item">
-          <div class="role">M.S. Computer(Electrical) Engineering</div>
-          <div class="org">Arizona State University</div>
-          <div class="period">Graduated 2024</div>
-          <div class="desc">Coursework in machine learning, signal processing, and data-driven systems with applications to neural and biomedical data analysis.</div>
-          <div class="desc" style="color: var(--cyan); margin-top: 4px;">Recipient — New American University Scholarship ($6,000) · Fall 2022 & Spring 2023</div>    
-        </div>
-
-        <div class="cv-item">
+          <div class="kind">Education</div>
           <div class="role">B.Tech. Electronics & Communications</div>
           <div class="org">Gandhi Institute of Technology and Management University</div>
           <div class="period">Graduated 2021</div>
           <div class="desc">Focused on signal processing, embedded systems, and computational methods, later transitioning into neural data science and intracranial signal analysis.</div>
           <div class="desc" style="color: var(--cyan); margin-top: 4px;">Graduated in the top 3% of the class</div>
         </div>
+        <div class="cv-item">
+          <div class="kind">Experience</div>
+          <div class="role">Research Assistant</div>
+          <div class="org">Jawaharlal Institute of Technology</div>
+          <div class="period">2021-2022</div>
+          <div class="desc">Literature review and analysis on image and signal processing methods.</div>
+          
+        </div>
+        <div class="cv-item">
+          <div class="kind">Education</div>
+          <div class="role">M.S. Computer(Electrical) Engineering</div>
+          <div class="org">Arizona State University</div>
+          <div class="period">2022 - 2024</div>
+          <div class="desc">Coursework in machine learning, signal processing, and data-driven systems with applications to neural and biomedical data analysis.</div>
+          <div class="desc" style="color: var(--cyan); margin-top: 4px;">Recipient — New American University Scholarship ($6,000) · Fall 2022 & Spring 2023</div>    
+        </div>
+        <div class="cv-item">
+          <div class="kind">Experience</div>
+          <div class="role">Graduate Research Assistant</div>
+          <div class="org"> Arizona state University</div>
+         
+          <div class="period">2023 - 2024</div>
+           <div class="desc">Supported Signals and Systems and Time-Frequency Signal Processing courses through grading, coursework assistance, and student mentoring.</div>
+        
+        </div>
+        <div class="cv-item">
+          <div class="kind">Experience</div>
+          <div class="role">Senior Research Associate</div>
+          <div class="org">Barrow Neurological Institute | Dignity Health </div>
+          <div class="period">2024 - Present</div>
+          <div class="desc">iEEG data preprocessing, single-unit analysis, affective task-switching paradigms, epilepsy cohort studies.</div>
+        </div>
       </div>
-    </div>
+      <a class="dl-btn cv-main" href="PHD%20CV%20lvarisa.pdf" target="_blank" rel="noopener">View Full CV (PDF) ↗</a>
     <!-- <a class="dl-btn" href="resume-1.pdf" download>↓ Download Full Resume (PDF)</a> -->
   
   </div>
@@ -1132,14 +1131,14 @@ window.addEventListener('resize', resizeBg);
 const nodes = Array.from({length: 65}, () => ({
   x: Math.random() * window.innerWidth,
   y: Math.random() * window.innerHeight,
-  vx: (Math.random() - 0.5) * 0.35,
-  vy: (Math.random() - 0.5) * 0.35,
+  vx: (Math.random() - 0.5) * 0.175,
+  vy: (Math.random() - 0.5) * 0.175,
   r: Math.random() * 2 + 1
 }));
 const spikeTrains = Array.from({length: 6}, (_, i) => ({
   y: window.innerHeight * (0.08 + i * 0.16),
   spikes: Array.from({length: 20}, () => ({ x: Math.random() * window.innerWidth, h: 5 + Math.random() * 9 })),
-  vx: 0.18 + Math.random() * 0.12
+  vx: 0.09 + Math.random() * 0.06
 }));
 function drawBg() {
   bgCtx.clearRect(0, 0, bgCanvas.width, bgCanvas.height);
